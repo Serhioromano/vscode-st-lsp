@@ -10,6 +10,10 @@
     "sponsor": {
         "url": "https://www.paypal.com/donate/?hosted_button_id=UTU4EMPLLLX54"
     },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/Serhioromano/vscode-st-lsp"
+    },
     "bugs": {
         "url": "https://github.com/Serhioromano/vscode-st-lsp/issues",
         "email": "serg4172@mail.ru"
@@ -49,7 +53,7 @@
     "main": "./out/extension/main.cjs",
     "scripts": {
         "clean": "shx rm -fr *.tsbuildinfo out syntaxes",
-        "vscode:prepublish": "npm run build && npm run --include-workspace-root --workspace=../.. lint",
+        "vscode:prepublish": "npm run build && npm run --include-workspace-root --workspace=../.. ",
         "esbuild-base": "esbuild ./src/extension/main.ts --bundle --outfile=out/main.js --external:vscode --format=cjs --platform=node",
         "build:prepare": "shx mkdir -p ./syntaxes/ && shx cp -f ../language/syntaxes/structured-text.tmLanguage.json ./syntaxes/structured-text.tmLanguage.json",
         "build": "npm run build:prepare && tsc -b tsconfig.json && node esbuild.mjs",

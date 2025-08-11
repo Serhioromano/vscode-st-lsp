@@ -1,2 +1,7 @@
 .vscode/**
 .vscode-test/**
+.src/**
+esbuild.mjs
+lanium-quickstart.md
+tsconfig.json
+tsconfig.tsbuildinfo
