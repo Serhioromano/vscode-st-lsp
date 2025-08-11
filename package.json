@@ -3,6 +3,13 @@
     "description": "Base workspace package",
     "version": "0.0.1",
     "type": "module",
+    "engines": {
+        "vscode": "^1.67.0"
+    },
+     "repository": {
+        "type": "git",
+        "url": "https://github.com/Serhioromano/vscode-st-lsp"
+    },
     "private": true,
     "scripts": {
         "clean": "npm run clean --workspaces",
@@ -15,6 +22,7 @@
     },
     "devDependencies": {
         "@types/node": "~20.17.48",
+        "esbuild": "^0.25.8",
         "shx": "~0.4.0",
         "typescript": "~5.8.3"
     },
