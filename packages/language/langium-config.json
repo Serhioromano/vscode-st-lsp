@@ -1,0 +1,16 @@
+{
+    "projectName": "StructuredText",
+    "languages": [
+        {
+            "id": "structured-text",
+            "grammar": "src/structured-text.langium",
+            "fileExtensions": [
+                "{st,exp,iecst}"
+            ],
+            "textMate": {
+                "out": "syntaxes/structured-text.tmLanguage.json"
+            }
+        }
+    ],
+    "out": "src/generated"
+}
